@@ -1,4 +1,3 @@
-# IMD 3901 : Milestone 1
 ### February 2, 2021
 
 **Overview**
