@@ -24,6 +24,6 @@ One of our successes for this week was deciding on a theme that addresses the qu
 
 **Next Steps**
 
-The next step in the design process would be to create the 3D environment itself. For our next scrum meeting, I am hoping to have at least a rough structure of the 3D environment that I am responsible for. However I will strive to add as much detail to the models as quickly as possible, since I am aware that I am also responsible for UV mapping and texturing the models.
+The next step in the design process would be to create the 3D environment itself. For our next scrum meeting, I am hoping to have at least a rough structure of the 3D environment that I am responsible for. However I will strive to add as much detail to the models as quickly as possible, since I am aware that I am also responsible for UV mapping and texturing the models. Additionally, we must begin working on our RFP document which is due on February 11, 2021.
 
 ### - Noreen Qureshi
