@@ -1,6 +1,7 @@
 ### February 9, 2021
 
 **Overview**
+
 Since we are still in the early planning stages of our project, this week we planned the layout and design of two environments and got some sample code working for our prototype and presentation coming up at the end of the week. Additionally, as a team we discussed the structure and organization of our Proposal document, which is also due later this week.
 
 Map Layout for Painting 2 :
