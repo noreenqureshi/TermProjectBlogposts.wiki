@@ -3,6 +3,9 @@
 **Overview**
 Since we are still in the early planning stages of our project, this week we planned the layout and design of two environments and got some sample code working for our prototype and presentation coming up at the end of the week. Additionally, as a team we discussed the structure and organization of our Proposal document, which is also due later this week.
 
+Map Layout for Painting 2 :
+https://i.imgur.com/YBPbTWS.png
+
 **Challenges**
 
 We had to balance many time consuming assignments, which was the biggest challenge for this week. Since it is almost reading week, naturally, many things will be due soon. Balancing a semester-long project is difficult, because it seems like there is so much time to complete things, when in reality the time will pass faster than we think. However, I do think that my team and I are on the right track and that each of us are taking small steps in the right direction.
