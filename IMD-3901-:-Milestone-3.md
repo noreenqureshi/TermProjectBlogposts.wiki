@@ -14,6 +14,9 @@ After our week long break, I created a low-fidelity polygon level layout. For th
 Low/Medium-Fidelity Level Layout : 
 ![](https://i.imgur.com/AlCDFYV.png) 
 
+Top view:
+![](https://i.imgur.com/CV9HkDV.png)
+
 **Challenges**
 
 For me, one of the biggest challenges was getting back into my regular work flow after our week long break. After a week of relaxation, coming back to long term projects seems scary and difficult to do. However, I told myself that I would at least create a low-fidelity layout of our level, and by doing that I got back into the modelling process. Creating the level did not seem so daunting anymore, after I started with simple shapes. Simply creating the level layout was enough to make me want to start a medium-fidelity model, which I had fun doing as well!
