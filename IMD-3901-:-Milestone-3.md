@@ -11,7 +11,8 @@ The presentation can be viewed [here](https://www.youtube.com/watch?v=YIuYUdXm2c
 
 After our week long break, I created a low-fidelity polygon level layout. For the low-fidelity layout, I simply added 3D objects in key places to represent the most distinguishable features in the level. This allows me to break down each section and slowly model each chunk in more detail. I am currently in the process of transforming the low-fidelity polygon layout into medium-fidelity, which can be seen on the main building
 
-Low/Medium-Fidelity Level Layout : ![](https://i.imgur.com/AlCDFYV.png) 
+Low/Medium-Fidelity Level Layout : 
+![](https://i.imgur.com/AlCDFYV.png) 
 
 **Challenges**
 
