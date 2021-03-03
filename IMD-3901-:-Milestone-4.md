@@ -11,7 +11,7 @@ Medium-Fidelity / Low-Poly Progress :
 
 Top view :
 <br>
-![](https://i.imgur.com/c3s7ORo.png)
+![](https://i.imgur.com/KRVWMAT.png)
 
 **Challenges**
 
