@@ -18,7 +18,7 @@ I think the biggest challenge this week was modelling the fine details of each m
 
 **Successes**
 
-My biggest success for this week was that I made any sort of progress at all. I've been feeling pretty burnt out lately, so I haven't had the motivation to continue working on things as much as I usually do, so I am glad that I still managed to move forward. My goal was to start UV mapping this week, but unfortunately I did not find the time to do so. However, I did find tutorials videos on how to export models from Maya into Substance painter, which is the step after UV mapping. I wanted to confirm that I **had **to UV map in Maya _before_ putting the time and effort into it, (I wanted to know if I had to do UV maps in Maya or if Substance Painter did it for me) so this bit of research gave me the green light to go ahead with UV mapping.
+My biggest success for this week was that I made any sort of progress at all. I've been feeling pretty burnt out lately, so I haven't had the motivation to continue working on things as much as I usually do, so I am glad that I still managed to move forward. My goal was to start UV mapping this week, but unfortunately I did not find the time to do so. However, I did find tutorials videos on how to export models from Maya into Substance painter, which is the step after UV mapping. I wanted to confirm that I **had** to UV map in Maya _before_ putting the time and effort into it, (I wanted to know if I had to do UV maps in Maya or if Substance Painter did it for me) so this bit of research gave me the green light to go ahead with UV mapping.
 
 ### Total hours spent this week: 7
 
