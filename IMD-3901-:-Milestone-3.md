@@ -32,3 +32,5 @@ I think our Alpha Presentation and design document were successful! As a team we
 **Next steps**
 
 Moving forward, my goal for the next milestone is to finish at least a medium-fidelity prototype of all the models needed for the level. I have one Maya file of the scene layout, and I plan on discussing with my team whether we should export the scene as one object or export each individual model as its own object. 
+
+### - Noreen Qureshi
