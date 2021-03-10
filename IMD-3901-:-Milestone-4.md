@@ -26,3 +26,5 @@ One of my successes was finishing two medium-fidelity models. I am glad that I m
 **Next steps**
 
 For next week, I hope to have all medium-fidelity models complete. This was my goal for last week as well, but unfortunately I did not achieve this due to being preoccupied with another course. This week I will work hard to complete the models, and I hope to begin UV mapping!
+
+### - Noreen Qureshi
