@@ -7,19 +7,22 @@ I made lots of progress this week! I finished up modelling the scene, applied ma
 Final scene: 
 <br>
 
-Persp
 ![](https://i.imgur.com/WsASmj5.png)
 
 Front
+<br>
 ![](https://i.imgur.com/vlSCiAm.png)
 
 Back
+<br>
 ![](https://i.imgur.com/Tk9JK6r.png)
 
 Side
+<br>
 ![](https://i.imgur.com/2dB3dsa.png)
 
 Top
+<br>
 ![](https://i.imgur.com/dikJXwx.png)
 
 **Challenges**
