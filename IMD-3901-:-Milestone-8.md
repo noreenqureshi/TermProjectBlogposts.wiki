@@ -14,7 +14,7 @@ Luckily, my team was very understanding, and also recalled some connection issue
 
 Higher Quality Painting Images
 <br>
-![](https://imgur.com/a/SLClPzO)
+![](https://i.imgur.com/g26nhUV.png)
 ![](https://i.imgur.com/tWSE4Lg.jpg)
 
 Models
